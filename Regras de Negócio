@@ -1,0 +1,28 @@
+# Regras de Negócio — Projeto Lumi
+Projeto: Lumi — API e Plataforma de Leitura Acessível para TDAH e Dislexia  
+Instituição: IFSP — Campus São Paulo Pirituba  
+---
+## 1. Objetivo das Regras de Negócio
+Definir as diretrizes, restrições e políticas operacionais que regem o funcionamento da **API de acessibilidade**, da **plataforma web aberta**, do **banco de dados** e da **integração com o Moodle** no Projeto Lumi.
+---
+
+## 2. Regras de Negócio (RN)
+
+* **RN01 — Disponibilização exclusiva de obras em domínio público:** A plataforma web aberta deve listar e disponibilizar apenas livros e textos comprovadamente em domínio público, não incluindo obras protegidas por direitos autorais sem autorização ou criações/traduções autorais próprias.
+* **RN02 — Escopo restrito a Web e Moodle:** O produto contempla exclusivamente a plataforma web aberta e a integração/plugin no ambiente virtual de aprendizagem Moodle, não abrangendo aplicativos móveis nativos (iOS ou Android) nem integrações com outros sistemas LMS.
+* **RN03 — Caráter estritamente assistivo (sem diagnóstico clínico):** O Lumi oferece recursos de adaptação visual e apoio à leitura (como fontes adaptadas para dislexia, modos de alto contraste e réguas de foco), sendo proibido realizar ou exibir diagnóstico médico, clínico ou psicológico de TDAH ou Dislexia.
+* **RN04 — Aplicação segura de valores padrão em preferências:** Quando uma preferência de leitura salva pelo usuário estiver ausente, corrompida ou fora dos limites válidos, o sistema deve aplicar um padrão seguro e manter a leitura funcionando sem interromper a experiência.
+* **RN05 — Comunicação obrigatória via HTTPS:** Todas as requisições e respostas entre a plataforma web, a integração/plugin no Moodle e a API devem ocorrer obrigatoriamente sobre HTTPS para segurança e compatibilidade com o Moodle.
+* **RN06 — Controle de origem (CORS) e persistência de dados:** A API deve restringir o consumo de seus recursos às origens autorizadas (plataforma web do Lumi e ambiente Moodle parceiro) e persistir no banco de dados apenas informações de catálogo de domínio público e configurações de leitura dos usuários.
+
+---
+
+## 3. Relação com os Requisitos do Projeto
+
+| Regra de Negócio | Impacto Prático no Sistema |
+| :--- | :--- | :--- |
+| **RN01** | Garante conformidade legal do acervo exibido na plataforma web. |
+| **RN02** | Mantém o escopo viável para a equipe e o cronograma do projeto. |
+| **RN03** | Posiciona os recursos visuais como escolha livre de conforto de leitura. |
+| **RN04** | Evita falhas visuais ou travamentos ao carregar configurações do usuário. |
+| **RN05 / RN06** | Assegura integração estável e segura com a API e o Moodle em produção. |
