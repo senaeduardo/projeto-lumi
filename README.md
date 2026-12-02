@@ -6,5 +6,3 @@ Plataforma web aberta: espaço online para leitura de livros de domínio públic
 Integração com o Moodle: funcionamento como ferramenta ou plugin dentro do ambiente virtual de aprendizagem para ampliar o suporte a estudantes.
 Banco de dados estruturado: gerenciamento do catálogo de obras em domínio público e armazenamento das preferências e configurações de leitura dos usuários.
 Documentação e manual do usuário: orientações sobre como utilizar os recursos de acessibilidade e realizar a integração da API.**
-*
-
