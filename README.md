@@ -7,4 +7,3 @@ Integração com o Moodle: funcionamento como ferramenta ou plugin dentro do amb
 Banco de dados estruturado: gerenciamento do catálogo de obras em domínio público e armazenamento das preferências e configurações de leitura dos usuários.
 Documentação e manual do usuário: orientações sobre como utilizar os recursos de acessibilidade e realizar a integração da API.**
 
-
